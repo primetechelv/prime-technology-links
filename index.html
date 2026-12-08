@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111111">
+<link rel="icon" type="image/jpeg" href="Prime_Technology_Logo_High_Resolution.jpg">
 <meta name="google-site-verification" content="yVEnqH3Ff1FkOT3JDhNy179n8gL6iY-3u9FxRJSd8V0" />
 <title>Prime Technology | كاميرات مراقبة وأنظمة أمنية في الزقازيق</title>
 <meta name="description" content="Prime Technology للحلول المتكاملة في الزقازيق والشرقية. توريد وتركيب وصيانة كاميرات المراقبة، إنذار الحريق والسرقة، التحكم في الدخول، الإنتركم، الشبكات والأنظمة الصوتية.">
@@ -23,8 +24,9 @@ a{color:inherit;text-decoration:none}
 .wrap{width:min(1120px,92%);margin:auto}
 header{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid #292929}
 nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-weight:900;font-size:22px;letter-spacing:.5px;direction:ltr;white-space:nowrap}
-.brand b{color:var(--red)}.brand small{display:block;color:var(--silver);font-size:9px;letter-spacing:3px;text-align:center;font-weight:500}
+.brand{display:flex;align-items:center;direction:ltr;white-space:nowrap}
+.brand img{display:block;width:210px;max-height:66px;object-fit:contain;border-radius:3px}
+@media(max-width:480px){.brand img{width:180px;max-height:58px}}
 nav .links{display:flex;gap:22px;color:#ddd;font-size:13px}
 nav .links a:hover{color:#ff5262}
 .hero{padding:94px 0 80px;background:radial-gradient(ellipse at 75% 10%,#4b1119 0,transparent 38%),linear-gradient(135deg,#141416,#080809 68%);border-bottom:1px solid #242424}
@@ -85,7 +87,7 @@ footer{border-top:1px solid #292929;padding:26px 0;color:#999;font-size:12px}
 <body>
 <header>
  <div class="wrap"><nav>
-  <a class="brand" href="#home">PRIME <b>TECHNOLOGY</b><small>INTEGRATED SOLUTIONS</small></a>
+  <a class="brand" href="#home" aria-label="Prime Technology home"><img src="Prime_Technology_Logo_High_Resolution.jpg" alt="Prime Technology - Integrated Solutions"></a>
   <div class="links"><a href="#services">خدماتنا</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></div>
  </nav></div>
 </header>
