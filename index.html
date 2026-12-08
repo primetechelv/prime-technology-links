@@ -43,6 +43,19 @@ section{padding:68px 0}
 .section-head .kicker{font-size:12px}
 h2{font-size:clamp(25px,4vw,36px);margin:5px 0 8px}
 .section-head p{margin:0;color:var(--muted);max-width:720px}
+.partners{padding:35px 0 42px;background:#f5f5f5;color:#171717;overflow:hidden;border-block:1px solid #d5d5d5}
+.partners .section-head{text-align:center;margin-bottom:22px}
+.partners .section-head .kicker{color:#b51c2c}
+.partners .section-head h2{color:#171717;font-size:clamp(22px,3vw,30px)}
+.partner-window{overflow:hidden;direction:ltr;position:relative}
+.partner-track{display:flex;align-items:center;gap:22px;width:max-content;animation:partner-scroll 42s linear infinite}
+.partner-window:hover .partner-track{animation-play-state:paused}
+.partner-set{display:flex;align-items:center;gap:22px;flex-shrink:0}
+.partner-logo{width:150px;height:82px;background:#fff;border:1px solid #e5e5e5;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:15px;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.partner-logo img{display:block;max-width:100%;max-height:52px;object-fit:contain}
+.partner-logo span{font-family:Arial,sans-serif;font-size:19px;font-weight:800;color:#242424;direction:ltr;white-space:nowrap}
+@keyframes partner-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.partner-track{animation:none}}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:linear-gradient(145deg,#1c1d20,#121315);border:1px solid #303135;border-radius:12px;padding:22px;min-height:170px}
 .card .num{color:var(--red);font-weight:900;font-size:13px;letter-spacing:1px}
@@ -61,7 +74,7 @@ footer{border-top:1px solid #292929;padding:26px 0;color:#999;font-size:12px}
 .footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .social{display:flex;gap:16px;flex-wrap:wrap;color:#ddd}
 .social a:hover{color:#ff6876}
-@media(max-width:760px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.links{flex-wrap:wrap;gap:12px!important}.hero{padding:65px 0}.grid{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}}
+@media(max-width:760px){nav{align-items:flex-start;padding:15px 0;flex-direction:column}.links{flex-wrap:wrap;gap:12px!important}.hero{padding:65px 0}.grid{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.partner-logo{width:125px;height:72px;padding:12px}.partner-track,.partner-set{gap:14px}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.points{grid-template-columns:1fr}.lead{font-size:16px}}
 </style>
 <script type="application/ld+json">
@@ -100,6 +113,30 @@ footer{border-top:1px solid #292929;padding:26px 0;color:#999;font-size:12px}
   <div class="actions">
    <a class="btn" href="https://wa.me/201025925153" target="_blank" rel="noopener">تواصل عبر واتساب</a>
    <a class="btn secondary" href="#services">اكتشف خدماتنا</a>
+  </div>
+ </div>
+</section>
+<section class="partners" id="partners" aria-label="العلامات التجارية التي نتعامل معها">
+ <div class="wrap"><div class="section-head"><div class="kicker">OUR TECHNOLOGY PARTNERS</div><h2>العلامات التجارية التي نتعامل معها</h2></div></div>
+ <div class="partner-window">
+  <div class="partner-track">
+   <div class="partner-set">
+    <div class="partner-logo"><img src="https://logo.clearbit.com/hikvision.com?size=240" alt="Hikvision" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/dahuasecurity.com?size=240" alt="Dahua" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/uniview.com?size=240" alt="UNV" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/ezviz.com?size=240" alt="EZVIZ" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/imoulife.com?size=240" alt="Imou" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/tiandy.com?size=240" alt="Tiandy" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/hilook.com?size=240" alt="HiLook" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/tendacn.com?size=240" alt="Tenda" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/dlink.com?size=240" alt="D-Link" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/ruijienetworks.com?size=240" alt="Ruijie" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/honeywell.com?size=240" alt="Honeywell" onerror="this.style.display='none'"></div>
+    <div class="partner-logo"><img src="https://logo.clearbit.com/bosch.com?size=240" alt="Bosch" onerror="this.style.display='none'"></div>
+   </div>
+   <div class="partner-set" aria-hidden="true">
+    <div class="partner-logo"><span>Hikvision</span></div><div class="partner-logo"><span>Dahua</span></div><div class="partner-logo"><span>UNV</span></div><div class="partner-logo"><span>EZVIZ</span></div><div class="partner-logo"><span>Imou</span></div><div class="partner-logo"><span>Tiandy</span></div><div class="partner-logo"><span>HiLook</span></div><div class="partner-logo"><span>Tenda</span></div><div class="partner-logo"><span>D-Link</span></div><div class="partner-logo"><span>Ruijie</span></div><div class="partner-logo"><span>Honeywell</span></div><div class="partner-logo"><span>Bosch</span></div>
+   </div>
   </div>
  </div>
 </section>
